@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I’m Felix 👋
 
-<!--
-**FG173940/FG173940** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I care about building software that is reliable, readable, and easy to maintain.
 
-Here are some ideas to get you started:
+## Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python · C# · Java
+
+## How I work
+
+- Understand the existing code before making changes.
+- Fix the underlying problem with the simplest effective solution.
+- Prioritise correctness, clarity, and sensible performance.
+- Test edge cases and check for regressions.
+
+I’m always learning and improving through the things I build.
